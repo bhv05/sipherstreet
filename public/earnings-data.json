@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-21T14:00:02Z",
+  "last_updated": "2026-11-22T13:54:13Z",
   "total_positions": 8,
   "earnings_calendar": [
     {
@@ -19,8 +19,8 @@
       "company": "Intuit Inc.",
       "date": "2026-11-19",
       "timing": "AMC",
-      "consensus_eps": 3.2,
-      "consensus_revenue": "$4.94B",
+      "consensus_eps": 3.33,
+      "consensus_revenue": "$4.95B",
       "last_quarter_result": "beat",
       "last_quarter_surprise": 0.26,
       "beat_rate_4q": "4/4",
