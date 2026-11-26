@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-25T16:38:35Z",
+  "last_updated": "2026-11-26T16:11:26Z",
   "total_positions": 8,
   "earnings_calendar": [
     {
@@ -12,7 +12,7 @@
       "last_quarter_result": "beat",
       "last_quarter_surprise": 0.45,
       "beat_rate_4q": "4/4",
-      "implied_move": 3.4
+      "implied_move": 3.2
     },
     {
       "ticker": "AVGO",
@@ -20,11 +20,11 @@
       "date": "2026-12-09",
       "timing": "AMC",
       "consensus_eps": 3.83,
-      "consensus_revenue": "$34.90B",
+      "consensus_revenue": "$34.91B",
       "last_quarter_result": "beat",
-      "last_quarter_surprise": 0.04,
+      "last_quarter_surprise": 0.08,
       "beat_rate_4q": "4/4",
-      "implied_move": 4.4
+      "implied_move": 4.6
     },
     {
       "ticker": "CR",
@@ -48,7 +48,7 @@
       "last_quarter_result": "miss",
       "last_quarter_surprise": -0.15,
       "beat_rate_4q": "3/4",
-      "implied_move": 3.6
+      "implied_move": 3.8
     },
     {
       "ticker": "BOXX",
