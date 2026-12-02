@@ -1,19 +1,7 @@
 {
-  "last_updated": "2026-11-30T18:01:39Z",
+  "last_updated": "2026-12-02T00:53:44Z",
   "total_positions": 8,
   "earnings_calendar": [
-    {
-      "ticker": "INTU",
-      "company": "Intuit Inc.",
-      "date": "2026-11-19",
-      "timing": "AMC",
-      "consensus_eps": 3.2,
-      "consensus_revenue": "$4.95B",
-      "last_quarter_result": "beat",
-      "last_quarter_surprise": 0.45,
-      "beat_rate_4q": "4/4",
-      "implied_move": 4.7
-    },
     {
       "ticker": "AVGO",
       "company": "Broadcom Inc.",
@@ -24,7 +12,7 @@
       "last_quarter_result": "beat",
       "last_quarter_surprise": 0.04,
       "beat_rate_4q": "4/4",
-      "implied_move": 4.4
+      "implied_move": 4.6
     },
     {
       "ticker": "CR",
@@ -48,7 +36,19 @@
       "last_quarter_result": "miss",
       "last_quarter_surprise": -0.15,
       "beat_rate_4q": "3/4",
-      "implied_move": 3.8
+      "implied_move": 4.1
+    },
+    {
+      "ticker": "INTU",
+      "company": "Intuit Inc.",
+      "date": "2027-02-25",
+      "timing": "AMC",
+      "consensus_eps": 3.2,
+      "consensus_revenue": "$4.95B",
+      "last_quarter_result": "beat",
+      "last_quarter_surprise": 0.45,
+      "beat_rate_4q": "4/4",
+      "implied_move": 8.7
     },
     {
       "ticker": "BOXX",
