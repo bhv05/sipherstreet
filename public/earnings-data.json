@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T13:46:13Z",
+  "last_updated": "2027-01-01T14:20:54Z",
   "total_positions": 8,
   "earnings_calendar": [
     {
@@ -24,7 +24,7 @@
       "last_quarter_result": "miss",
       "last_quarter_surprise": -0.15,
       "beat_rate_4q": "3/4",
-      "implied_move": 1.0
+      "implied_move": 5.0
     },
     {
       "ticker": "INTU",
@@ -36,7 +36,7 @@
       "last_quarter_result": "beat",
       "last_quarter_surprise": 0.45,
       "beat_rate_4q": "4/4",
-      "implied_move": 9.9
+      "implied_move": 5.2
     },
     {
       "ticker": "AVGO",
@@ -48,7 +48,7 @@
       "last_quarter_result": "beat",
       "last_quarter_surprise": 0.08,
       "beat_rate_4q": "4/4",
-      "implied_move": 5.2
+      "implied_move": 5.3
     },
     {
       "ticker": "BOXX",
